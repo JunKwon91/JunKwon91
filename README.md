@@ -1,14 +1,12 @@
 # 박준권
 
-**React Native 개발자 · 4년차**
+**React Native 개발자 · 4년차** &nbsp;[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gusals3078@gmail.com)
 
 사용자가 매일 손으로 만지는 모바일 기능을 만듭니다.
 
 - 실시간 채팅, 동영상 피드, 결제, 지도 길안내를 개발해 출시했습니다
 - 설계부터 출시와 운영까지 맡아 왔습니다
 - 요즘은 디자인 시스템과 네이티브 모듈처럼 여러 앱이 함께 쓰는 기반을 만듭니다
-
-📫 [gusals3078@gmail.com](mailto:gusals3078@gmail.com)
 
 ---
 
